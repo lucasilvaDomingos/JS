@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste de comandos</title>
+</head>
+<body>
+    <!-- soma.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'}) 
+            (Serve para localizar o número para a moeda que quiser) -->
+    <script>
+        var n1 = Number(window.prompt('Digite um Número '))
+        var n2 = Number(window.prompt('Digite um Número '))
+        var soma = n1 + n2
+        window.alert('Aqui está a soma dos números: ' + soma)//sempre que for adicionar algo fora dos '' lembrar de adicionar o +
+        var nome = window.prompt('Qual é o seu nome?')
+        document.write(`Seu nome possúi ${nome.length} letras <br/>`)
+        document.write(`Esse é o seu nome ${nome.toUpperCase()}<br/>`)
+        document.write(`Esse é o seu nome ${nome.toLowerCase()}`)
+    </script>
+</body>
+</html>
